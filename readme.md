@@ -17,6 +17,14 @@ Backend: Railway
 
 ## Local Development
 
+### Clone Repository
+```bash
+mkdir text-to-speach-application
+git clone "https://github.com/MJaman786/text-to-speech-app.git"
+cd text-to-speech-app
+```
+### Now open Two seperate terminal to run frontend and backend
+
 ### Frontend
 ```bash
 cd frontend
